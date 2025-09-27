@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Panel Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>Panel de Administración</h2>
+  <button onclick="logout()">Cerrar sesión</button>
+</header>
+<main>
+  <nav>
+    <button onclick="showTab('productos')">Productos</button>
+    <button onclick="showTab('clientes')">Clientes</button>
+    <button onclick="showTab('pedidos')">Pedidos</button>
+    <button onclick="showTab('insumos')">Insumos</button>
+    <button onclick="showTab('promos')">Promociones</button>
+  </nav>
+  <section id="productos" class="tab">
+    <h3>Gestión de Productos</h3>
+    <button onclick="addProduct()">Añadir producto</button>
+    <table id="productTable"></table>
+  </section>
+  <section id="clientes" class="tab hidden">
+    <h3>Clientes</h3>
+    <table id="clientTable"></table>
+  </section>
+  <section id="pedidos" class="tab hidden">
+    <h3>Pedidos</h3>
+    <table id="orderAdminTable"></table>
+  </section>
+  <section id="insumos" class="tab hidden">
+    <h3>Insumos</h3>
+    <div id="stockTable"></div>
+  </section>
+  <section id="promos" class="tab hidden">
+    <h3>Promociones</h3>
+    <button onclick="addPromo()">Crear promoción</button>
+    <div id="promoList"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dashboard - Cliente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>Bienvenido <span id="userName"></span></h2>
+  <button onclick="logout()">Cerrar sesión</button>
+</header>
+<main>
+  <section>
+    <h3>Catálogo</h3>
+    <div id="productList"></div>
+  </section>
+  <section>
+    <h3>Mis pedidos</h3>
+    <table id="orderTable"></table>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
